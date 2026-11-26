@@ -1,0 +1,9 @@
+comparison,Time,p_value,significance,effect_size_d,magnitude
+5uM_CPT vs Media_control,24hrs,0.09194187188353073,ns,-0.97,large
+5uM_CPT vs DMSO_0.005pct,24hrs,0.040119774152816576,p_value < 0.05,1.85,large
+10uM_CPT vs Media_control,24hrs,0.9191926747079433,ns,0.05,negligible
+10uM_CPT vs DMSO_0.01pct,24hrs,1.32918394533869e-4,p_value < 0.001,13.76,large
+5uM_CPT vs Media_control,48hrs,0.002697995366515106,p_value < 0.01,-2.2,large
+5uM_CPT vs DMSO_0.005pct,48hrs,0.004650477377041736,p_value < 0.01,-3.49,large
+10uM_CPT vs Media_control,48hrs,0.001323625791982445,p_value < 0.01,-2.54,large
+10uM_CPT vs DMSO_0.01pct,48hrs,0.00708786793405629,p_value < 0.01,-4.17,large
